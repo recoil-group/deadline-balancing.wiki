@@ -85,6 +85,10 @@ How fast bullets travel, measured in studs/s.
 
 Similar to weight, these values are meant to be reasonable, but not perfectly accurate to real life.
 
+### Notes and tips
+
+- Penetration is linked to velocity. You can increase penetration by increasing velocity.
+
 ## Barrel Deviation
 
 How far rounds can deviate from where they were aimed. Basically, how accurate a weapon is.
@@ -94,6 +98,10 @@ There are two values:
 - **Max deviation**: the maximum amount of deviation, the farthest away a shot can land (red circle on the deviation graph).
 
 The deviation number in the stats of a specific attachment show how much it will modify the max deviation. For most guns, average deviation is 1/2 of max deviation (shotguns are the exception). 
+
+### Notes and Tips
+
+- Deviation gets worse at longer ranges, so focus on lowering it for sniper/marksman setups.
 
 ## Fire Rate
 
