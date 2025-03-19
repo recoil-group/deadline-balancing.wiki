@@ -67,7 +67,23 @@ The vertical and horizontal recoil stats also determine the recoil direction/ang
 
 ## Damage
 
+The amount of damage per shot. All players have 100 health.
+
+Refer to the damage graph in the editor to see how much damage a weapon does. Different ammo types have different damage dropoff at range, so be sure to look at the whole damage graph and not just the number. Also, hitting different body parts results in different amounts of damage (click the buttons under the graph to view). 
+
+Attachment damage stats can be seen as percentages. For example, if an attachment has 0.18 damage, that means it increases the weapon's damage by 18% (of the weapon's base damage). Base damage is not necessarily the default damage (7.62x51 rifles have 127 base damage, but most setups do 100 by default).
+
+### Notes and tips
+
+- Bullets can damage multiple body parts (so a bullet with 90 damage can kill in one shot if it hits both torso and arm).
+- Focus on damage breakpoints, like 100 damage (1 shot kill), 50 damage (2 shot kill), 34 damage (3 shot kill), etc.
+- Most fights happen at less than 300 studs, so it is pointless to increase your damage for extremely long ranges.
+
 ## Velocity
+
+How fast bullets travel, measured in studs/s. 
+
+Similar to weight, these values are meant to be reasonable, but not perfectly accurate to real life.
 
 ## Barrel Deviation
 
