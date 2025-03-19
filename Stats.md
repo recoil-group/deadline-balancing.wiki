@@ -8,8 +8,6 @@ Your total loadout weight (both weapons + utility items) determines how fast you
 
 **_Lower value = sprint faster and for longer_**
 
-### Why not real units?
-
 Attachment weight was most likely based off of kilograms originally, but since then so many attachments have been added that this unit is no longer followed. We try to add reasonable weights, but do not use accurate real life weights for balancing purposes.
 
 ### Notes & tips
@@ -25,8 +23,6 @@ Ergonomics (ergo) affects various weapon handling traits:
 - **Reload speed**: time to reload your weapon.
 - **Equip speed**: time to switch to this weapon.
 - **Aim stamina**: how long you can stay aimed in before weapon sway.
-
-### How it works
 
 Think of the ergonomics number as a percentage. 0 being the worst, and 100 being the best. For example, let's say the M4 has a minimum ADS time of 0.2 seconds, and a maximum of 0.6 seconds (each weapon has unique min/max values).
 - 0 ergo = 0.6s ADS time
@@ -49,8 +45,6 @@ There are two recoil stats:
 
 _**Lower values = less recoil**_.
 
-### How it works
-
 Average recoil is the average of vertical and horizontal recoil, and determines the overall amount of recoil. 
 
 Similar to ergo, the average acts as a percentage between min and max values of various recoil properties such as camera recoil, knockback, rotation recoil, roll recoil, etc. Each gun has their unique min/max values for these properties, resulting in recoil patterns that feel different.
@@ -70,8 +64,6 @@ The vertical and horizontal recoil stats also determine the recoil direction/ang
 The amount of damage per shot. All players have 100 health.
 
 Refer to the damage graph in the editor to see how much damage a weapon does. Different ammo types have different damage dropoff at range, so be sure to look at the whole damage graph and not just the number. Also, hitting different body parts results in different amounts of damage (click the buttons under the graph to view). 
-
-### How it works
 
 Attachment damage stats can be seen as percentages. For example, if an attachment has 0.18 damage stat, that means it increases the weapon's damage by 18% (of the weapon's base damage). Base damage is not necessarily the default damage (7.62x51 rifles have 127 base damage, but most setups do 100 by default).
 
