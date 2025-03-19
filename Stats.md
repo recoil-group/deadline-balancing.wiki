@@ -79,16 +79,6 @@ Attachment damage stats can be seen as percentages. For example, if an attachmen
 - Focus on damage breakpoints, like 100 damage (1 shot kill), 50 damage (2 shot kill), 34 damage (3 shot kill), etc.
 - Most fights happen at less than 300 studs, so it is pointless to increase your damage for extremely long ranges.
 
-## Velocity
-
-How fast bullets travel, measured in studs/s. 
-
-Similar to weight, these values are meant to be reasonable, but not perfectly accurate to real life.
-
-### Notes and tips
-
-- Penetration is linked to velocity. You can increase penetration by increasing velocity.
-
 ## Barrel Deviation
 
 How far rounds can deviate from where they were aimed. Basically, how accurate a weapon is.
@@ -102,6 +92,32 @@ The deviation number in the stats of a specific attachment show how much it will
 ### Notes and Tips
 
 - Deviation gets worse at longer ranges, so focus on lowering it for sniper/marksman setups.
+
+## Velocity
+
+How fast bullets travel, measured in studs/s. 
+
+Similar to weight, these values are meant to be reasonable, but not perfectly accurate to real life.
+
+## Velocity Loss
+
+The percentage of velocity lost over distance, measured at 1000 studs. 
+
+## Penetration
+
+How thick of a wall your bullets can travel through. Measured in studs. 
+
+### Notes and tips
+
+- Penetration is mainly affected by ammo type. 
+- Penetration is also linked to velocity. You can increase penetration by increasing velocity.
+- Different map objects can be easier or harder to penetrate, depending on the material.
+
+## Suppression
+
+How well your weapon can induce suppression effects for enemies if you shoot near them. 
+
+Suppression percentages depend on caliber, so 50% suppression on an M4 is less than 50% suppression on a G3.
 
 ## Fire Rate
 
