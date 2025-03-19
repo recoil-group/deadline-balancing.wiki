@@ -6,7 +6,7 @@ The weight of a weapon, in abritrary Deadline weight units.
 
 Your total loadout weight (both weapons + utility items) determines how fast your character's movement speed and movement stamina.
 
-TL;DR **_Lower weight = sprint faster and for longer_**
+**_Lower value = sprint faster and for longer_**
 
 ### Why not real units?
 
@@ -26,6 +26,7 @@ Ergonomics (ergo) affects various weapon handling traits:
 - **Equip speed**: time to switch to this weapon.
 - **Aim stamina**: how long you can stay aimed in before weapon sway.
 
+
 Think of the ergonomics number as a percentage. 0 being the worst, and 100 being the best. For example, let's say the M4 has a minimum ADS time of 0.2 seconds, and a maximum of 0.6 seconds (each weapon has unique min/max values).
 - 0 ergo = 0.6s ADS time
 - 50 ergo = 0.4s ADS time
@@ -36,7 +37,19 @@ Think of the ergonomics number as a percentage. 0 being the worst, and 100 being
 - Ergonomics is capped at 0 and 100 (values outside this range have no effect). 
 - Ergonomics is often considered the most important stat by skilled players.
 
-## Vertical/Horizontal Recoil
+## Recoil
+
+Recoil is how much your gun moves after shooting. 
+
+There are two recoil stats: 
+
+- Vertical recoil: up and down movement
+- Horizontal recoil: side-to-side movement.
+
+_**Lower values = less recoil**_.
+
+### How it works
+
 
 ## Magazine Capacity
 
