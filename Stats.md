@@ -10,7 +10,7 @@ Your total loadout weight (both weapons + utility items) determines how fast you
 
 Attachment weight was most likely based off of kilograms originally, but since then so many attachments have been added that this unit is no longer followed. We try to add reasonable weights, but do not use accurate real life weights for balancing purposes.
 
-### Notes & tips
+### Notes
 
 - All loadouts have a base weight of 0.2.
 - You can remove your secondary weapon and grenades to reduce weight.
@@ -29,7 +29,7 @@ Think of the ergonomics number as a percentage. 0 being the worst, and 100 being
 - 50 ergo = 0.4s ADS time
 - 100 ergo = 0.2s ADS time.
 
-### Notes & tips
+### Notes
 
 - Ergonomics is capped at 0 and 100 (values outside this range have no effect). 
 - Ergonomics is often considered the most important stat by skilled players.
@@ -54,7 +54,7 @@ The vertical and horizontal recoil stats also determine the recoil direction/ang
 - High vertical relative to horizontal = less sideways/diagonal jumps, more vertical jumps.
 - High horizontal relative to horizontal = more sideways/diagonal jumps, less vertical jumps.
 
-### Notes & tips
+### Notes
 
 - Reducing horizontal recoil is more important, because it is harder to control than vertical recoil.
 - While you should focus on horizontal, decreasing your average recoil is also important as well.
@@ -67,7 +67,7 @@ Refer to the damage graph in the editor to see how much damage a weapon does. Di
 
 Attachment damage stats can be seen as percentages. For example, if an attachment has 0.18 damage stat, that means it increases the weapon's damage by 18% (of the weapon's base damage). Base damage is not necessarily the default damage (7.62x51 rifles have 127 base damage, but most setups do 100 by default).
 
-### Notes and tips
+### Notes
 
 - Bullets can damage multiple body parts (so a bullet with 90 damage can kill in one shot if it hits both torso and arm).
 - Focus on damage breakpoints like 100 damage (1 shot kill), 50 damage (2 shot kill), 34 damage (3 shot kill), etc.
@@ -82,7 +82,7 @@ There are two values:
 
 The deviation number in the stats of a specific attachment show how much it will modify the max deviation. For most guns, average deviation is 1/2 of max deviation (shotguns are the exception). 
 
-### Notes and Tips
+### Notes
 
 - Deviation gets worse at longer ranges, so focus on lowering it for sniper/marksman setups.
 
@@ -100,7 +100,7 @@ The percentage of velocity lost over distance, measured at 1000 studs.
 
 How thick of a wall your bullets can travel through. Measured in studs. 
 
-### Notes and tips
+### Notes
 
 - Penetration is mainly affected by ammo type. 
 - Penetration is also linked to velocity. You can increase penetration by increasing velocity.
